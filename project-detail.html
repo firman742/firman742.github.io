@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Detail Project Hafidz Firman Abdullah" />
+    <meta name="author" content="Hafidz Firman Abdullah" />
+    <title>Hafidz's Portfolio | Project Detail</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo-bgblack.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+
+<body class="d-flex flex-column h-100 bg-light">
+    <main class="flex-shrink-0">
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+            <div class="container px-5">
+                <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary"><img
+                            src="assets/logo-bgwhite.png" alt="Logo" width="120px"></span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Project Detail Content -->
+        <div class="container px-5 my-5">
+            <div class="row gx-5 justify-content-center">
+                <div class="col-lg-10 col-xl-9 col-xxl-8">
+
+                    <!-- Back Button -->
+                    <div class="mb-4">
+                        <a href="projects.html" class="btn btn-outline-secondary">
+                            <i class="bi bi-arrow-left me-2"></i>Back to Projects
+                        </a>
+                    </div>
+
+                    <!-- Content will be injected by JavaScript -->
+                    <div id="projectDetail">
+                        <!-- Loading state -->
+                        <div class="text-center py-5">
+                            <div class="spinner-border text-primary" role="status">
+                                <span class="visually-hidden">Loading...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-4 mt-auto">
+        <div class="container px-5">
+            <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                <div class="col-auto">
+                    <div class="small m-0">Copyright &copy; Hafidz Firman Portfolio 2026</div>
+                </div>
+                <div class="col-auto">
+                    <a class="small" href="#!">Privacy</a>
+                    <span class="mx-1">&middot;</span>
+                    <a class="small" href="#!">Terms</a>
+                    <span class="mx-1">&middot;</span>
+                    <a class="small" href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Data Projects
+        const projectsData = {
+            1: {
+                id: 1,
+                title: 'EEG Real-time Dashboard',
+                category: 'Python · Django · Dashboard · Data Visualization',
+                image: 'assets/project-eeg.png',
+                overview: 'Dashboard interaktif untuk memantau hasil klasifikasi EEG siswa yang digunakan sebagai alat bantu observasi kesiapan belajar siswa berdasarkan sinyal otak.',
+                description: `
+                    <p>Proyek ini dikembangkan sebagai bagian dari penelitian di bidang neuro-teknologi pendidikan. Dashboard ini memungkinkan pengguna untuk memantau secara real-time hasil klasifikasi sinyal EEG dari siswa yang sedang belajar.</p>
+                    <p>Data EEG diproses menggunakan algoritma machine learning untuk mengklasifikasikan tingkat konsentrasi dan kesiapan belajar siswa. Hasil klasifikasi ditampilkan dalam bentuk grafik dan visualisasi yang mudah dipahami oleh guru maupun peneliti.</p>
+                `,
+                tech_stack: ['Python', 'Django', 'Pandas', 'Matplotlib', 'WebSocket', 'Bootstrap', 'Chart.js'],
+                features: [
+                    'Visualisasi real-time data EEG',
+                    'Klasifikasi kesiapan belajar siswa',
+                    'Dashboard interaktif dengan grafik dinamis',
+                    'Export data untuk analisis lebih lanjut',
+                    'Multi-user access untuk guru dan peneliti'
+                ],
+                role: 'Fullstack Developer',
+                duration: '3 bulan',
+                link: 'https://siap-belajar.taudashabulquran.com'
+            },
+            2: {
+                id: 2,
+                title: 'Website Management Bimbel Zidnan Course',
+                category: 'Laravel · Management System · CRUD · Payment · Job Portal',
+                image: 'assets/project-zidnan.png',
+                // ===== UPDATED OVERVIEW =====
+                overview: 'Sistem manajemen bimbingan belajar berbasis web untuk Zidnan Learning Center menggunakan Laravel. Dilengkapi dengan fitur job portal / lowongan kerja untuk rekrutmen tutor dan staf.',
+                description: `
+                    <p>Sistem ini dirancang untuk mengelola seluruh operasional bimbingan belajar Zidnan Learning Center. Mulai dari pendaftaran siswa, penjadwalan kelas, manajemen tutor, hingga pembayaran dan komunikasi antar stakeholder.</p>
+                    <p>Dengan sistem ini, lembaga dapat memantau perkembangan siswa, mengoptimalkan penjadwalan tutor, dan meningkatkan transparansi keuangan kepada wali murid.</p>
+                    <!-- ===== ADDED DESCRIPTION ABOUT JOB PORTAL ===== -->
+                    <p><strong>Fitur Job Portal / Lowongan Kerja:</strong> Sistem ini juga dilengkapi dengan job portal yang memungkinkan lembaga untuk mempublikasikan lowongan kerja bagi tutor dan staf pengajar. Kandidat dapat mengirimkan lamaran secara online, dan admin dapat mengelola proses rekrutmen secara terintegrasi.</p>
+                `,
+                tech_stack: ['PHP', 'Laravel', 'MySQL', 'Bootstrap', 'JavaScript', 'Midtrans (Payment Gateway)'],
+                features: [
+                    'Manajemen data siswa, tutor, dan kelas',
+                    'Sistem pembayaran online dengan Midtrans',
+                    'Penjadwalan otomatis dan manajemen jadwal',
+                    'Komunikasi real-time antara admin, tutor, siswa, dan wali murid',
+                    'Laporan keuangan dan transparansi pembayaran',
+                    'Dashboard monitoring untuk admin',
+                    // ===== ADDED FEATURE =====
+                    'Job portal / lowongan kerja untuk rekrutmen tutor dan staf'
+                ],
+                role: 'Fullstack Developer',
+                duration: '8 Bulan',
+                link: 'https://zidnan.com'
+            },
+            3: {
+                id: 3,
+                title: 'SIA PW Aisyiyah Jatim',
+                category: 'Laravel · Accounting System · Financial Reporting',
+                image: 'assets/project-aisyah.png',
+                overview: 'Sistem informasi akuntansi berbasis web yang mendukung pengelolaan transaksi keuangan dan pelaporan keuangan yang terstruktur.',
+                description: `
+                    <p>Sistem Informasi Akuntansi ini dikembangkan untuk Pimpinan Wilayah Aisyiyah Jawa Timur sebagai solusi digitalisasi pencatatan keuangan organisasi.</p>
+                    <p>Sistem ini mengadopsi prinsip-prinsip akuntansi dasar dengan fitur pencatatan transaksi, jurnal umum, buku besar, hingga pembuatan laporan keuangan seperti neraca saldo, laba rugi, dan posisi keuangan.</p>
+                `,
+                tech_stack: ['PHP', 'Laravel', 'MySQL', 'Bootstrap', 'JavaScript', 'Chart.js'],
+                features: [
+                    'Pencatatan transaksi keuangan',
+                    'Jurnal umum dan buku besar',
+                    'Neraca saldo dan laporan laba rugi',
+                    'Laporan posisi keuangan',
+                    'Export laporan ke PDF/Excel',
+                    'Multi-level user (admin, bendahara, pengawas)'
+                ],
+                role: 'Fullstack Developer',
+                duration: '4 bulan',
+                link: 'https://disposisi.engineering-umsura.id'
+            },
+            4: {
+                id: 4,
+                title: 'Sistem Kendali Disposisi Surat Berbasis AI',
+                category: 'Laravel · NLP · AI · Document Management',
+                image: 'assets/project-disposisi.png',
+                overview: 'Sistem disposisi surat berbasis web dengan implementasi Natural Language Processing (NLP) untuk klasifikasi surat dan rekomendasi disposisi otomatis.',
+                description: `
+                    <p>Sistem ini mengotomatisasi proses pengelolaan surat di instansi pemerintahan atau organisasi. Dengan implementasi NLP, sistem dapat membaca dan memahami isi surat, kemudian memberikan rekomendasi disposisi ke unit kerja yang tepat.</p>
+                    <p>Fitur alur disposisi bertingkat memungkinkan surat diteruskan ke beberapa level jabatan sesuai struktur organisasi, dengan monitoring status real-time dan arsip dokumen yang terintegrasi.</p>
+                `,
+                tech_stack: ['PHP', 'Laravel', 'MySQL', 'Python (NLP)', 'NLTK', 'Bootstrap', 'JavaScript'],
+                features: [
+                    'Klasifikasi surat otomatis dengan NLP',
+                    'Rekomendasi disposisi berdasarkan isi surat',
+                    'Alur disposisi bertingkat sesuai struktur organisasi',
+                    'Monitoring status disposisi real-time',
+                    'Pengarsipan dokumen digital',
+                    'Dashboard pelaporan dan analisis',
+                    'Manajemen surat masuk dan keluar'
+                ],
+                role: 'Fullstack Developer + AI Integration',
+                duration: '6 bulan',
+                link: 'https://dispo.engineering-umsura.id'
+            }
+        };
+
+        // Get project ID from URL
+        function getProjectId() {
+            const params = new URLSearchParams(window.location.search);
+            return parseInt(params.get('id')) || 1;
+        }
+
+        // Render project detail
+        function renderProjectDetail() {
+            const id = getProjectId();
+            const project = projectsData[id];
+
+            const container = document.getElementById('projectDetail');
+
+            if (!project) {
+                container.innerHTML = `
+                    <div class="text-center py-5">
+                        <h2 class="text-danger">Project not found</h2>
+                        <a href="projects.html" class="btn btn-primary mt-3">Back to Projects</a>
+                    </div>
+                `;
+                return;
+            }
+
+            // Build tech stack badges
+            const techBadges = project.tech_stack.map(tech =>
+                `<span class="badge bg-secondary me-1 mb-1 p-2">${tech}</span>`
+            ).join('');
+
+            // Build features list
+            const featuresList = project.features.map(feature =>
+                `<li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>${feature}</li>`
+            ).join('');
+
+            container.innerHTML = `
+                <div class="card shadow border-0 rounded-4 overflow-hidden">
+                    <!-- Header Image -->
+                    <div class="bg-gradient-primary-to-secondary p-5 text-center">
+                        <img src="${project.image}" alt="${project.title}" style="max-height: 200px; width: auto; border-radius: 12px; background: white; padding: 1rem; box-shadow: 0 4px 15px rgba(0,0,0,0.2);" />
+                    </div>
+
+                    <div class="card-body p-5">
+                        <!-- Badge Category -->
+                        <span class="badge bg-primary fs-6 p-2 mb-3">${project.category}</span>
+
+                        <!-- Title -->
+                        <h1 class="display-5 fw-bolder mb-3">${project.title}</h1>
+
+                        <!-- Overview -->
+                        <div class="bg-light p-4 rounded-4 mb-4">
+                            <h5 class="fw-bolder text-primary">📋 Overview</h5>
+                            <p class="mb-0">${project.overview}</p>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="mb-4">
+                            <h5 class="fw-bolder text-primary">📝 Description</h5>
+                            ${project.description}
+                        </div>
+
+                        <!-- Tech Stack -->
+                        <div class="mb-4">
+                            <h5 class="fw-bolder text-primary">🛠️ Tech Stack</h5>
+                            <div class="mt-2">${techBadges}</div>
+                        </div>
+
+                        <!-- Features -->
+                        <div class="mb-4">
+                            <h5 class="fw-bolder text-primary">✨ Key Features</h5>
+                            <ul class="list-unstyled mt-2">
+                                ${featuresList}
+                            </ul>
+                        </div>
+
+                        <!-- Additional Info -->
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <div class="bg-light p-3 rounded-4 text-center">
+                                    <span class="text-muted small">Role</span>
+                                    <h5 class="mb-0">${project.role}</h5>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="bg-light p-3 rounded-4 text-center">
+                                    <span class="text-muted small">Duration</span>
+                                    <h5 class="mb-0">${project.duration}</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="${project.link}" class="btn btn-primary px-4" target="_blank">
+                                <i class="bi bi-eye me-2"></i>View Live Project
+                            </a>
+                            <a href="projects.html" class="btn btn-outline-secondary px-4">
+                                <i class="bi bi-arrow-left me-2"></i>All Projects
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', renderProjectDetail);
+    </script>
+</body>
+
+</html>
