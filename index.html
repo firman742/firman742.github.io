@@ -16,9 +16,9 @@
         body {
             font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
             background: #f4f6f9;
-            padding: 40px 20px;
+            padding: 20px;
             color: #1e293b;
-            line-height: 1.6;
+            line-height: 1.5;
         }
 
         .container {
@@ -27,7 +27,8 @@
             background: #ffffff;
             border-radius: 16px;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
-            padding: 50px 60px;
+            padding: 40px 50px;
+            position: relative;
         }
 
         /* ========== TYPOGRAPHY ========== */
@@ -43,8 +44,8 @@
             font-weight: 700;
             color: #0a2540;
             border-bottom: 3px solid #2563eb;
-            padding-bottom: 8px;
-            margin: 36px 0 20px 0;
+            padding-bottom: 6px;
+            margin: 28px 0 16px 0;
             display: inline-block;
         }
 
@@ -52,20 +53,20 @@
             font-size: 18px;
             font-weight: 600;
             color: #1e293b;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         h4 {
             font-size: 15px;
             font-weight: 600;
             color: #334155;
-            margin-top: 12px;
+            margin-top: 10px;
             margin-bottom: 4px;
         }
 
         .text-muted {
             color: #64748b;
-            font-size: 14px;
+            font-size: 13px;
         }
 
         .text-primary {
@@ -73,7 +74,7 @@
         }
 
         .text-sm {
-            font-size: 14px;
+            font-size: 13px;
         }
 
         .fw-bold {
@@ -85,14 +86,14 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 32px;
-            height: 32px;
-            min-width: 32px;
-            min-height: 32px;
+            width: 30px;
+            height: 30px;
+            min-width: 30px;
+            min-height: 30px;
             background-color: #ffffff;
             border-radius: 50%;
             border: 2px solid #e2e8f0;
-            padding: 6px;
+            padding: 5px;
             flex-shrink: 0;
             transition: all 0.2s ease;
             vertical-align: middle;
@@ -107,109 +108,91 @@
         }
 
         .icon-svg-sm {
-            width: 24px;
-            height: 24px;
-            min-width: 24px;
-            min-height: 24px;
-            padding: 4px;
+            width: 22px;
+            height: 22px;
+            min-width: 22px;
+            min-height: 22px;
+            padding: 3px;
             border-width: 1.5px;
-        }
-
-        .icon-svg-lg {
-            width: 40px;
-            height: 40px;
-            min-width: 40px;
-            min-height: 40px;
-            padding: 8px;
-            border-width: 2px;
-        }
-
-        .icon-svg:hover {
-            border-color: #2563eb;
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
         }
 
         /* ========== LAYOUT ========== */
         .row {
             display: flex;
-            gap: 30px;
+            gap: 24px;
             flex-wrap: wrap;
         }
 
         .col-2 {
             flex: 2;
-            min-width: 280px;
+            min-width: 260px;
         }
 
         .col-3 {
             flex: 3;
-            min-width: 320px;
+            min-width: 300px;
         }
 
         .col-4 {
             flex: 4;
-            min-width: 360px;
-        }
-
-        .col-full {
-            flex: 1 1 100%;
+            min-width: 340px;
         }
 
         /* ========== HEADER / COVER ========== */
         .cover {
             text-align: center;
-            padding: 40px 20px 30px 20px;
+            padding: 35px 20px 25px 20px;
             background: linear-gradient(135deg, #0a2540 0%, #1e3a5f 100%);
             border-radius: 12px;
             color: #ffffff;
-            margin-bottom: 40px;
+            margin-bottom: 32px;
         }
 
         .cover .name {
-            font-size: 42px;
+            font-size: 40px;
             font-weight: 800;
             letter-spacing: 1px;
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
 
         .cover .title {
-            font-size: 20px;
+            font-size: 19px;
             font-weight: 300;
             color: #94a3b8;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
 
         .cover .tagline {
-            font-size: 16px;
+            font-size: 15px;
             color: #cbd5e1;
             font-style: italic;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
         }
 
         .cover .divider {
-            width: 60px;
+            width: 50px;
             height: 3px;
             background: #2563eb;
-            margin: 16px auto;
+            margin: 12px auto;
             border-radius: 4px;
         }
 
         .cover .contact-row {
             display: flex;
             justify-content: center;
-            gap: 24px;
+            gap: 18px;
             flex-wrap: wrap;
-            font-size: 14px;
+            font-size: 13px;
             color: #94a3b8;
-            margin-top: 8px;
+            margin-top: 6px;
         }
 
         .cover .contact-row .contact-item {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
             background: rgba(255, 255, 255, 0.08);
-            padding: 6px 14px 6px 8px;
+            padding: 4px 12px 4px 6px;
             border-radius: 30px;
             backdrop-filter: blur(4px);
         }
@@ -217,19 +200,19 @@
         .cover .contact-row .contact-item .icon-svg {
             background-color: #ffffff;
             border-color: rgba(255, 255, 255, 0.3);
-            width: 28px;
-            height: 28px;
-            min-width: 28px;
-            min-height: 28px;
-            padding: 5px;
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            min-height: 24px;
+            padding: 4px;
         }
 
         /* ========== CARD ========== */
         .card {
             background: #f8fafc;
             border-radius: 10px;
-            padding: 20px 24px;
-            margin-bottom: 14px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
             border-left: 4px solid #2563eb;
         }
 
@@ -237,31 +220,19 @@
             border-left-color: #94a3b8;
         }
 
-        .card-green {
-            border-left-color: #16a34a;
-        }
-
-        .card-purple {
-            border-left-color: #7c3aed;
-        }
-
-        .card-orange {
-            border-left-color: #f59e0b;
-        }
-
         /* ========== SKILLS ========== */
         .skill-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px 12px;
-            margin-top: 6px;
+            gap: 6px 10px;
+            margin-top: 4px;
         }
 
         .skill-tag {
             background: #e2e8f0;
-            padding: 4px 14px;
+            padding: 3px 12px;
             border-radius: 20px;
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 500;
             color: #1e293b;
         }
@@ -273,8 +244,8 @@
 
         /* ========== PROJECT ========== */
         .project {
-            margin-bottom: 28px;
-            padding-bottom: 24px;
+            margin-bottom: 22px;
+            padding-bottom: 18px;
             border-bottom: 1px solid #e2e8f0;
         }
 
@@ -289,21 +260,21 @@
             justify-content: space-between;
             align-items: flex-start;
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 6px;
         }
 
         .project-tech {
             display: flex;
             flex-wrap: wrap;
-            gap: 6px;
-            margin: 4px 0 6px 0;
+            gap: 4px;
+            margin: 3px 0 4px 0;
         }
 
         .project-tech span {
             background: #e2e8f0;
-            padding: 2px 12px;
+            padding: 1px 10px;
             border-radius: 12px;
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 500;
             color: #334155;
         }
@@ -311,13 +282,13 @@
         .project ul {
             list-style: none;
             padding-left: 0;
-            margin-top: 6px;
+            margin-top: 4px;
         }
 
         .project ul li {
-            padding: 2px 0 2px 24px;
+            padding: 1px 0 1px 20px;
             position: relative;
-            font-size: 14px;
+            font-size: 13px;
         }
 
         .project ul li::before {
@@ -330,8 +301,8 @@
 
         /* ========== PROJECT SCREENSHOT ========== */
         .project-screenshot {
-            margin-top: 12px;
-            border-radius: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
             overflow: hidden;
             border: 1px solid #e2e8f0;
             background: #f8fafc;
@@ -342,13 +313,13 @@
         }
 
         .project-screenshot:hover {
-            transform: scale(1.005);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transform: scale(1.003);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
         }
 
         .project-screenshot img {
             width: 100%;
-            max-height: 300px;
+            max-height: 280px;
             object-fit: cover;
             display: block;
             transition: opacity 0.3s ease;
@@ -360,13 +331,13 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: rgba(0, 0, 0, 0.4);
+            background: rgba(0, 0, 0, 0.35);
             display: flex;
             align-items: center;
             justify-content: center;
             opacity: 0;
             transition: opacity 0.3s ease;
-            border-radius: 10px;
+            border-radius: 8px;
         }
 
         .project-screenshot:hover .overlay {
@@ -375,40 +346,40 @@
 
         .project-screenshot .overlay span {
             background: rgba(255, 255, 255, 0.9);
-            padding: 8px 20px;
+            padding: 6px 16px;
             border-radius: 30px;
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 600;
             color: #0a2540;
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
         }
 
         .project-screenshot .caption {
-            padding: 8px 12px;
-            font-size: 12px;
+            padding: 6px 10px;
+            font-size: 11px;
             color: #64748b;
             background: #f1f5f9;
             font-style: italic;
         }
 
         .project-screenshot-placeholder {
-            padding: 40px 20px;
+            padding: 30px 16px;
             background: #e2e8f0;
             color: #64748b;
-            font-size: 14px;
+            font-size: 13px;
             text-align: center;
-            border-radius: 8px;
+            border-radius: 6px;
         }
 
         .project-screenshot-placeholder .icon {
-            font-size: 32px;
+            font-size: 28px;
             display: block;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
-        /* ========== LIGHTBOX / POPUP ========== */
+        /* ========== LIGHTBOX ========== */
         .lightbox {
             display: none;
             position: fixed;
@@ -416,11 +387,11 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0, 0, 0, 0.9);
+            background: rgba(0, 0, 0, 0.92);
             z-index: 9999;
             align-items: center;
             justify-content: center;
-            padding: 40px;
+            padding: 30px;
             cursor: pointer;
             opacity: 0;
             transition: opacity 0.3s ease;
@@ -432,25 +403,25 @@
         }
 
         .lightbox .lightbox-content {
-            max-width: 90%;
-            max-height: 85vh;
-            border-radius: 12px;
+            max-width: 92%;
+            max-height: 88vh;
+            border-radius: 10px;
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
             object-fit: contain;
             background: #ffffff;
-            padding: 4px;
+            padding: 3px;
         }
 
         .lightbox .lightbox-caption {
             position: absolute;
-            bottom: 30px;
+            bottom: 25px;
             left: 50%;
             transform: translateX(-50%);
             background: rgba(0, 0, 0, 0.7);
             color: #ffffff;
-            padding: 10px 24px;
+            padding: 8px 20px;
             border-radius: 30px;
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 500;
             pointer-events: none;
             white-space: nowrap;
@@ -461,10 +432,10 @@
 
         .lightbox .lightbox-close {
             position: absolute;
-            top: 20px;
-            right: 30px;
+            top: 16px;
+            right: 24px;
             color: #ffffff;
-            font-size: 40px;
+            font-size: 36px;
             font-weight: 300;
             cursor: pointer;
             transition: transform 0.2s ease;
@@ -481,7 +452,7 @@
             justify-content: space-between;
             align-items: flex-start;
             flex-wrap: wrap;
-            padding: 10px 0;
+            padding: 8px 0;
             border-bottom: 1px solid #f1f5f9;
         }
 
@@ -492,7 +463,7 @@
         .edu-item .year {
             font-weight: 600;
             color: #2563eb;
-            min-width: 110px;
+            min-width: 100px;
         }
 
         /* ========== CERTIFICATION ========== */
@@ -501,9 +472,9 @@
             justify-content: space-between;
             align-items: flex-start;
             flex-wrap: wrap;
-            padding: 8px 0;
+            padding: 6px 0;
             border-bottom: 1px solid #f1f5f9;
-            font-size: 14px;
+            font-size: 13px;
         }
 
         .cert-item:last-child {
@@ -513,25 +484,25 @@
         .cert-item .year {
             font-weight: 600;
             color: #2563eb;
-            min-width: 60px;
+            min-width: 50px;
         }
 
         /* ========== CONTACT ========== */
         .contact-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 16px 24px;
+            gap: 12px 20px;
             background: #f8fafc;
-            padding: 16px 24px;
+            padding: 14px 20px;
             border-radius: 10px;
-            margin-top: 6px;
+            margin-top: 4px;
         }
 
         .contact-grid .contact-item {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
-            font-size: 14px;
+            gap: 8px;
+            font-size: 13px;
         }
 
         .contact-grid .contact-item a {
@@ -544,61 +515,319 @@
         }
 
         .contact-grid .contact-item .icon-svg {
-            width: 28px;
-            height: 28px;
-            min-width: 28px;
-            min-height: 28px;
-            padding: 5px;
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            min-height: 24px;
+            padding: 4px;
             border-color: #cbd5e1;
         }
 
-        /* ========== PRINT STYLES ========== */
+        /* ========== EXPORT PDF BUTTON ========== */
+        .pdf-export-btn {
+            position: sticky;
+            top: 16px;
+            z-index: 100;
+            float: right;
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.35);
+            transition: all 0.3s ease;
+            margin-bottom: 8px;
+        }
+
+        .pdf-export-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(37, 99, 235, 0.45);
+        }
+
+        .pdf-export-btn:active {
+            transform: translateY(0);
+        }
+
+        .pdf-export-btn .icon {
+            font-size: 16px;
+        }
+
+        /* ========== PRINT STYLES - A4 FULL PAGE ========== */
+        @page {
+            size: A4;
+            margin: 0.4in 0.4in 0.4in 0.4in;
+        }
+
         @media print {
+
+            /* Reset body untuk print */
+            html,
             body {
+                margin: 0;
+                padding: 0;
                 background: #ffffff;
-                padding: 0.2in;
+                width: 100%;
+                height: 100%;
+            }
+
+            body {
+                padding: 0;
+                margin: 0;
+                font-size: 11pt;
+                line-height: 1.4;
             }
 
             .container {
+                max-width: 100%;
                 box-shadow: none;
-                padding: 20px 30px;
                 border-radius: 0;
+                padding: 12px 18px;
+                margin: 0;
+                background: #ffffff;
             }
 
-            .cover {
+            /* ===== SEMBUNYIKAN ELEMEN INTERAKTIF ===== */
+            .pdf-export-btn {
+                display: none !important;
+            }
+
+            .project-screenshot .overlay {
+                display: none !important;
+            }
+
+            .lightbox {
+                display: none !important;
+            }
+
+            /* ===== PASTIKAN WARNA TETAP ===== */
+            * {
                 -webkit-print-color-adjust: exact !important;
                 print-color-adjust: exact !important;
                 color-adjust: exact !important;
+            }
+
+            /* ===== COVER ===== */
+            .cover {
+                padding: 24px 15px 18px 15px;
+                border-radius: 10px;
+                margin-bottom: 20px;
+            }
+
+            .cover .name {
+                font-size: 34px;
+            }
+
+            .cover .title {
+                font-size: 16px;
+            }
+
+            .cover .tagline {
+                font-size: 13px;
+                margin-bottom: 10px;
+            }
+
+            .cover .divider {
+                margin: 8px auto;
+                width: 40px;
+            }
+
+            .cover .contact-row {
+                gap: 10px;
+                font-size: 11px;
             }
 
             .cover .contact-row .contact-item {
-                background: rgba(255, 255, 255, 0.1);
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-                color-adjust: exact !important;
+                padding: 3px 10px 3px 5px;
+                background: rgba(255, 255, 255, 0.12);
             }
 
-            .icon-svg {
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-                color-adjust: exact !important;
+            .cover .contact-row .contact-item .icon-svg {
+                width: 20px;
+                height: 20px;
+                min-width: 20px;
+                min-height: 20px;
+                padding: 3px;
             }
 
-            .skill-tag,
+            /* ===== HEADINGS ===== */
+            h2 {
+                font-size: 18px;
+                margin: 16px 0 10px 0;
+                padding-bottom: 4px;
+                border-bottom-width: 2px;
+            }
+
+            h3 {
+                font-size: 15px;
+            }
+
+            h4 {
+                font-size: 13px;
+                margin-top: 6px;
+            }
+
+            /* ===== TEXT ===== */
+            .text-muted {
+                font-size: 11px;
+            }
+
+            .text-sm {
+                font-size: 11px;
+            }
+
+            p {
+                font-size: 12px;
+                margin-bottom: 4px;
+            }
+
+            /* ===== CARD ===== */
+            .card {
+                padding: 12px 16px;
+                margin-bottom: 8px;
+                border-left-width: 3px;
+            }
+
+            .card ul li {
+                font-size: 12px;
+                padding: 1px 0 1px 18px;
+            }
+
+            /* ===== SKILLS ===== */
+            .skill-grid {
+                gap: 4px 8px;
+            }
+
+            .skill-tag {
+                font-size: 10px;
+                padding: 2px 10px;
+            }
+
+            /* ===== PROJECT ===== */
+            .project {
+                margin-bottom: 14px;
+                padding-bottom: 12px;
+            }
+
+            .project-header h3 {
+                font-size: 14px;
+            }
+
+            .project-header .text-muted {
+                font-size: 10px;
+            }
+
             .project-tech span {
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-                color-adjust: exact !important;
+                font-size: 9px;
+                padding: 1px 8px;
+            }
+
+            .project ul li {
+                font-size: 11.5px;
+                padding: 1px 0 1px 18px;
+            }
+
+            /* ===== SCREENSHOT ===== */
+            .project-screenshot {
+                margin-top: 6px;
+                border-radius: 6px;
+            }
+
+            .project-screenshot img {
+                max-height: 160px;
+            }
+
+            .project-screenshot .caption {
+                font-size: 10px;
+                padding: 4px 8px;
+            }
+
+            .project-screenshot-placeholder {
+                padding: 20px 12px;
+                font-size: 11px;
+            }
+
+            .project-screenshot-placeholder .icon {
+                font-size: 22px;
+            }
+
+            /* ===== EDUCATION ===== */
+            .edu-item {
+                padding: 5px 0;
+                font-size: 12px;
+            }
+
+            .edu-item .year {
+                font-size: 12px;
+                min-width: 80px;
+            }
+
+            /* ===== CERTIFICATION ===== */
+            .cert-item {
+                padding: 4px 0;
+                font-size: 12px;
+            }
+
+            .cert-item .year {
+                font-size: 12px;
+                min-width: 45px;
+            }
+
+            .cert-item .text-sm {
+                font-size: 10px;
+            }
+
+            /* ===== CONTACT ===== */
+            .contact-grid {
+                padding: 10px 14px;
+                gap: 6px 14px;
+                border-radius: 8px;
+            }
+
+            .contact-grid .contact-item {
+                font-size: 11px;
+                gap: 6px;
+            }
+
+            .contact-grid .contact-item .icon-svg {
+                width: 20px;
+                height: 20px;
+                min-width: 20px;
+                min-height: 20px;
+                padding: 3px;
+            }
+
+            /* ===== ROW ===== */
+            .row {
+                gap: 14px;
+            }
+
+            .col-2,
+            .col-3,
+            .col-4 {
+                min-width: unset;
+            }
+
+            /* ===== FOOTER ===== */
+            .container>div:last-child {
+                margin-top: 20px !important;
+                padding-top: 10px !important;
+                font-size: 10px !important;
+            }
+
+            /* ===== PAGE BREAK CONTROL ===== */
+            .project {
+                break-inside: avoid;
+                page-break-inside: avoid;
             }
 
             .card {
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-                color-adjust: exact !important;
-                break-inside: avoid;
-            }
-
-            .project {
                 break-inside: avoid;
                 page-break-inside: avoid;
             }
@@ -606,54 +835,41 @@
             .project-screenshot {
                 break-inside: avoid;
                 page-break-inside: avoid;
-                cursor: default;
-            }
-
-            .project-screenshot .overlay {
-                display: none !important;
-            }
-
-            .project-screenshot img {
-                max-height: 220px;
             }
 
             h2 {
-                border-bottom-color: #2563eb;
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-                color-adjust: exact !important;
-            }
-
-            .contact-grid {
-                -webkit-print-color-adjust: exact !important;
-                print-color-adjust: exact !important;
-                color-adjust: exact !important;
-            }
-
-            .lightbox {
-                display: none !important;
+                break-after: avoid;
             }
         }
 
         /* ========== RESPONSIVE ========== */
         @media (max-width: 640px) {
             .container {
-                padding: 20px;
+                padding: 14px;
+            }
+
+            .pdf-export-btn {
+                position: relative;
+                top: 0;
+                float: none;
+                width: 100%;
+                justify-content: center;
+                margin-bottom: 12px;
             }
 
             .cover .name {
-                font-size: 28px;
+                font-size: 26px;
             }
 
             .cover .contact-row {
                 flex-direction: column;
                 align-items: center;
-                gap: 6px;
+                gap: 5px;
             }
 
             .row {
                 flex-direction: column;
-                gap: 10px;
+                gap: 8px;
             }
 
             .col-2,
@@ -670,16 +886,16 @@
             .edu-item,
             .cert-item {
                 flex-direction: column;
-                gap: 4px;
+                gap: 2px;
             }
 
             .project-screenshot img {
-                max-height: 180px;
+                max-height: 150px;
             }
 
             .contact-grid {
                 flex-direction: column;
-                gap: 10px;
+                gap: 6px;
             }
 
             .cover .contact-row .contact-item {
@@ -688,21 +904,27 @@
             }
 
             .lightbox {
-                padding: 16px;
+                padding: 12px;
             }
 
             .lightbox .lightbox-caption {
-                bottom: 16px;
-                font-size: 12px;
-                padding: 6px 16px;
+                bottom: 12px;
+                font-size: 11px;
+                padding: 5px 14px;
                 white-space: normal;
             }
 
             .lightbox .lightbox-close {
-                top: 12px;
-                right: 16px;
-                font-size: 30px;
+                top: 10px;
+                right: 12px;
+                font-size: 28px;
             }
+        }
+
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
         }
     </style>
 </head>
@@ -710,6 +932,16 @@
 <body>
 
     <div class="container">
+
+        <!-- ============================================================ -->
+        <!-- EXPORT PDF BUTTON -->
+        <!-- ============================================================ -->
+        <div class="clearfix">
+            <button class="pdf-export-btn" onclick="exportPDF()">
+                <span class="icon">📥</span>
+                Download PDF (A4)
+            </button>
+        </div>
 
         <!-- ============================================================ -->
         <!-- COVER -->
@@ -747,11 +979,11 @@
         <h2>Tentang Saya</h2>
         <div class="row">
             <div class="col-4">
-                <p style="margin-bottom: 10px;">
+                <p style="margin-bottom: 8px;">
                     Saya adalah mahasiswa S1 Informatika di <strong>Universitas Muhammadiyah Surabaya</strong>
                     dengan keahlian di bidang pengembangan perangkat lunak, khususnya aplikasi berbasis web.
                 </p>
-                <p style="margin-bottom: 10px;">
+                <p style="margin-bottom: 8px;">
                     Berpengalaman sebagai Web Developer dalam merancang, mengembangkan, menguji, dan memelihara
                     aplikasi menggunakan <strong>Laravel, AngularJS, JavaScript, Bootstrap, dan Tailwind CSS</strong>.
                 </p>
@@ -764,11 +996,11 @@
             <div class="col-2">
                 <div class="card" style="border-left-color: #0a2540;">
                     <h4 style="margin-top: 0;">Status</h4>
-                    <p style="font-size: 14px; margin-bottom: 4px;">Mahasiswa Informatika</p>
-                    <p style="font-size: 14px; margin-bottom: 4px;">Web Developer</p>
-                    <p style="font-size: 14px;">Tentor</p>
-                    <hr style="margin: 12px 0; border: none; border-top: 1px solid #e2e8f0;" />
-                    <p style="font-size: 13px; color: #475569; margin-bottom: 0;">
+                    <p style="font-size: 13px; margin-bottom: 2px;">Mahasiswa Informatika</p>
+                    <p style="font-size: 13px; margin-bottom: 2px;">Web Developer</p>
+                    <p style="font-size: 13px;">Tentor</p>
+                    <hr style="margin: 8px 0; border: none; border-top: 1px solid #e2e8f0;" />
+                    <p style="font-size: 12px; color: #475569; margin-bottom: 0;">
                         <strong>Menguasai:</strong> PHP, Python, HTML, CSS, JavaScript, MySQL, MVC, OOP, RESTful API,
                         SDLC
                     </p>
@@ -822,29 +1054,29 @@
 
         <div class="card">
             <div
-                style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 6px;">
+                style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 4px;">
                 <h3 style="margin-bottom: 0;">Web Developer</h3>
                 <span class="text-muted" style="font-weight: 600;">2022 &ndash; 2026</span>
             </div>
-            <div class="text-muted" style="margin-bottom: 8px;">PT. Mumtaz Teknologi Indonesia &bull; Surabaya</div>
-            <ul style="list-style: none; padding-left: 0; margin: 0; font-size: 14px;">
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+            <div class="text-muted" style="margin-bottom: 6px;">PT. Mumtaz Teknologi Indonesia &bull; Surabaya</div>
+            <ul style="list-style: none; padding-left: 0; margin: 0; font-size: 13px;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Mengembangkan dan memelihara aplikasi web menggunakan Laravel
                 </li>
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Terlibat dalam pengembangan <strong>LMS</strong> dan <strong>Sistem PPDB</strong>
                 </li>
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Analisis kebutuhan, perancangan fitur, implementasi backend &amp; frontend
                 </li>
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Integrasi database dan RESTful API
                 </li>
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Kolaborasi tim dengan Git, ClickUp, dan Trello
                 </li>
@@ -853,17 +1085,17 @@
 
         <div class="card card-gray">
             <div
-                style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 6px;">
+                style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 4px;">
                 <h3 style="margin-bottom: 0;">Magang Web Developer</h3>
                 <span class="text-muted" style="font-weight: 600;">Feb &ndash; Mar 2022</span>
             </div>
-            <div class="text-muted" style="margin-bottom: 8px;">PT. Mumtaz Teknologi Indonesia &bull; Surabaya</div>
-            <ul style="list-style: none; padding-left: 0; margin: 0; font-size: 14px;">
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+            <div class="text-muted" style="margin-bottom: 6px;">PT. Mumtaz Teknologi Indonesia &bull; Surabaya</div>
+            <ul style="list-style: none; padding-left: 0; margin: 0; font-size: 13px;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Meningkatkan tampilan website dengan template <strong>Metronic</strong> modern
                 </li>
-                <li style="padding: 2px 0 2px 20px; position: relative;">
+                <li style="padding: 1px 0 1px 18px; position: relative;">
                     <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
                     Menghasilkan antarmuka yang responsif dan menarik bagi pengguna
                 </li>
@@ -889,7 +1121,7 @@
                 <span>NumPy</span>
                 <span>Pandas</span>
             </div>
-            <p style="font-size: 14px; color: #475569; margin: 4px 0 8px 0;">
+            <p style="font-size: 13px; color: #475569; margin: 3px 0 6px 0;">
                 Memetakan kecerdasan emosional siswa difabel untuk analisis perkembangan dan penyesuaian program
                 pembelajaran.
             </p>
@@ -900,7 +1132,7 @@
                 <div class="project-screenshot-placeholder" style="display: none;">
                     <span class="icon">🖼️</span>
                     Screenshot SIBI<br />
-                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/sibi.png)</span>
+                    <span style="font-size: 11px;">(Tambahkan gambar di: assets/screenshots/sibi.png)</span>
                 </div>
                 <div class="overlay">
                     <span>🔍 Klik untuk perbesar</span>
@@ -935,7 +1167,7 @@
                 <div class="project-screenshot-placeholder" style="display: none;">
                     <span class="icon">🖼️</span>
                     Screenshot Zidnan Course<br />
-                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/zidnan.png)</span>
+                    <span style="font-size: 11px;">(Tambahkan gambar di: assets/screenshots/zidnan.png)</span>
                 </div>
                 <div class="overlay">
                     <span>🔍 Klik untuk perbesar</span>
@@ -955,7 +1187,7 @@
                 <span>Laravel</span>
                 <span>MySQL</span>
                 <span>Chart.js</span>
-                <span>Alphine.js</span>
+                <span>Alpine.js</span>
                 <span>Tailwind</span>
             </div>
             <ul>
@@ -970,7 +1202,7 @@
                 <div class="project-screenshot-placeholder" style="display: none;">
                     <span class="icon">🖼️</span>
                     Screenshot Aisyiyah Accounting<br />
-                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/aisyah.png)</span>
+                    <span style="font-size: 11px;">(Tambahkan gambar di: assets/screenshots/aisyah.png)</span>
                 </div>
                 <div class="overlay">
                     <span>🔍 Klik untuk perbesar</span>
@@ -991,7 +1223,7 @@
                 <span>MySQL</span>
                 <span>Python</span>
                 <span>NLP</span>
-                <span>Alphine.js</span>
+                <span>Alpine.js</span>
                 <span>Tailwind</span>
             </div>
             <ul>
@@ -1007,7 +1239,7 @@
                 <div class="project-screenshot-placeholder" style="display: none;">
                     <span class="icon">🖼️</span>
                     Screenshot Disposisi AI<br />
-                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/disposisi.png)</span>
+                    <span style="font-size: 11px;">(Tambahkan gambar di: assets/screenshots/disposisi.png)</span>
                 </div>
                 <div class="overlay">
                     <span>🔍 Klik untuk perbesar</span>
@@ -1019,7 +1251,7 @@
         <!-- ============================================================ -->
         <!-- EDUCATION -->
         <!-- ============================================================ -->
-        <h2 style="margin-top: 36px;">Pendidikan</h2>
+        <h2 style="margin-top: 28px;">Pendidikan</h2>
 
         <div class="edu-item">
             <div>
@@ -1117,7 +1349,7 @@
         <!-- FOOTER -->
         <!-- ============================================================ -->
         <div
-            style="margin-top: 40px; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 20px; font-size: 13px; color: #94a3b8;">
+            style="margin-top: 28px; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 14px; font-size: 12px; color: #94a3b8;">
             &copy; 2026 Hafidz Firman Abdullah &bull; Portfolio ini juga tersedia di
             <a href="https://firman742.github.io" style="color: #2563eb; text-decoration: none;">firman742.github.io</a>
         </div>
@@ -1139,18 +1371,14 @@
     <script>
         /**
          * Buka lightbox dengan gambar dari elemen yang diklik
-         * @param {HTMLElement} element - Elemen .project-screenshot yang diklik
          */
         function openLightbox(element) {
-            // Cari gambar di dalam elemen
             const img = element.querySelector('img');
             if (!img) return;
 
-            // Cari caption
             const caption = element.querySelector('.caption');
             const captionText = caption ? caption.textContent.trim() : '';
 
-            // Set gambar ke lightbox
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightboxImage');
             const lightboxCaption = document.getElementById('lightboxCaption');
@@ -1159,11 +1387,8 @@
             lightboxImg.alt = img.alt || 'Screenshot proyek';
             lightboxCaption.textContent = captionText;
 
-            // Tampilkan lightbox
             lightbox.classList.add('active');
-            document.body.style.overflow = 'hidden'; // Prevent scroll
-
-            // Tambahkan event keyboard untuk ESC
+            document.body.style.overflow = 'hidden';
             document.addEventListener('keydown', handleEscKey);
         }
 
@@ -1173,12 +1398,12 @@
         function closeLightbox() {
             const lightbox = document.getElementById('lightbox');
             lightbox.classList.remove('active');
-            document.body.style.overflow = ''; // Restore scroll
+            document.body.style.overflow = '';
             document.removeEventListener('keydown', handleEscKey);
         }
 
         /**
-         * Handle tombol ESC untuk menutup lightbox
+         * Handle tombol ESC
          */
         function handleEscKey(e) {
             if (e.key === 'Escape') {
@@ -1187,24 +1412,29 @@
         }
 
         /**
-         * Mencegah klik pada gambar menutup lightbox (agar user bisa melihat detail)
-         * Tapi klik di luar gambar akan menutup
+         * Prevent klik gambar menutup lightbox
          */
         document.addEventListener('DOMContentLoaded', function () {
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightboxImage');
 
-            // Klik pada gambar tidak menutup lightbox
             lightboxImg.addEventListener('click', function (e) {
                 e.stopPropagation();
             });
 
-            // Klik pada caption juga tidak menutup
             const caption = document.getElementById('lightboxCaption');
             caption.addEventListener('click', function (e) {
                 e.stopPropagation();
             });
         });
+
+        /**
+         * EXPORT PDF - Menggunakan window.print()
+         * @page A4 dan @media print sudah diatur di CSS
+         */
+        function exportPDF() {
+            window.print();
+        }
     </script>
 
 </body>
