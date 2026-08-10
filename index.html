@@ -1,164 +1,727 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Portfolio Hafidz Firman Abdullah - Fullstack Web Developer" />
-    <meta name="author" content="Hafidz Firman Abdullah" />
-    <title>Hafidz's Portfolio | Home</title>
-    <link rel="icon" type="image/x-icon" href="assets/logo-bgblack.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
-        rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <link href="css/styles.css" rel="stylesheet" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Hafidz Firman Abdullah</title>
+    <style>
+        /* ========== RESET & GLOBAL ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 40px 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            padding: 50px 60px;
+        }
+
+        /* ========== TYPOGRAPHY ========== */
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #0a2540;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0a2540;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 8px;
+            margin: 36px 0 20px 0;
+            display: inline-block;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+
+        h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #334155;
+            margin-top: 12px;
+            margin-bottom: 4px;
+        }
+
+        .text-muted {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .text-primary {
+            color: #2563eb;
+        }
+
+        .text-sm {
+            font-size: 14px;
+        }
+
+        .fw-bold {
+            font-weight: 700;
+        }
+
+        /* ========== LAYOUT ========== */
+        .row {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .col-2 {
+            flex: 2;
+            min-width: 280px;
+        }
+
+        .col-3 {
+            flex: 3;
+            min-width: 320px;
+        }
+
+        .col-4 {
+            flex: 4;
+            min-width: 360px;
+        }
+
+        .col-full {
+            flex: 1 1 100%;
+        }
+
+        /* ========== HEADER / COVER ========== */
+        .cover {
+            text-align: center;
+            padding: 40px 20px 30px 20px;
+            background: linear-gradient(135deg, #0a2540 0%, #1e3a5f 100%);
+            border-radius: 12px;
+            color: #ffffff;
+            margin-bottom: 40px;
+        }
+
+        .cover .name {
+            font-size: 42px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .cover .title {
+            font-size: 20px;
+            font-weight: 300;
+            color: #94a3b8;
+            margin-bottom: 12px;
+        }
+
+        .cover .tagline {
+            font-size: 16px;
+            color: #cbd5e1;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .cover .divider {
+            width: 60px;
+            height: 3px;
+            background: #2563eb;
+            margin: 16px auto;
+            border-radius: 4px;
+        }
+
+        .cover .contact-row {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            color: #94a3b8;
+            margin-top: 8px;
+        }
+
+        .cover .contact-row span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* ========== CARD ========== */
+        .card {
+            background: #f8fafc;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 14px;
+            border-left: 4px solid #2563eb;
+        }
+
+        .card-gray {
+            border-left-color: #94a3b8;
+        }
+
+        .card-green {
+            border-left-color: #16a34a;
+        }
+
+        .card-purple {
+            border-left-color: #7c3aed;
+        }
+
+        .card-orange {
+            border-left-color: #f59e0b;
+        }
+
+        /* ========== SKILLS ========== */
+        .skill-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 12px;
+            margin-top: 6px;
+        }
+
+        .skill-tag {
+            background: #e2e8f0;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #1e293b;
+        }
+
+        .skill-tag.primary {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        /* ========== PROJECT ========== */
+        .project {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .project:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 4px 0 6px 0;
+        }
+
+        .project-tech span {
+            background: #e2e8f0;
+            padding: 2px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+            color: #334155;
+        }
+
+        .project ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 6px;
+        }
+
+        .project ul li {
+            padding: 2px 0 2px 24px;
+            position: relative;
+            font-size: 14px;
+        }
+
+        .project ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-weight: 700;
+        }
+
+        /* ========== EDUCATION ========== */
+        .edu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .edu-item:last-child {
+            border-bottom: none;
+        }
+
+        .edu-item .year {
+            font-weight: 600;
+            color: #2563eb;
+            min-width: 110px;
+        }
+
+        /* ========== CERTIFICATION ========== */
+        .cert-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 14px;
+        }
+
+        .cert-item:last-child {
+            border-bottom: none;
+        }
+
+        .cert-item .year {
+            font-weight: 600;
+            color: #2563eb;
+            min-width: 60px;
+        }
+
+        /* ========== CONTACT ========== */
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px 32px;
+            background: #f8fafc;
+            padding: 16px 20px;
+            border-radius: 10px;
+            margin-top: 6px;
+        }
+
+        .contact-grid a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .contact-grid a:hover {
+            text-decoration: underline;
+        }
+
+        /* ========== PRINT STYLES ========== */
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0.2in;
+            }
+
+            .container {
+                box-shadow: none;
+                padding: 20px 30px;
+                border-radius: 0;
+            }
+
+            .cover {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            .skill-tag,
+            .project-tech span {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            .card {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+                break-inside: avoid;
+            }
+
+            .project {
+                break-inside: avoid;
+            }
+
+            h2 {
+                border-bottom-color: #2563eb;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 640px) {
+            .container {
+                padding: 20px;
+            }
+
+            .cover .name {
+                font-size: 28px;
+            }
+
+            .cover .contact-row {
+                flex-direction: column;
+                align-items: center;
+                gap: 6px;
+            }
+
+            .row {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .col-2,
+            .col-3,
+            .col-4 {
+                flex: 1 1 100%;
+                min-width: unset;
+            }
+
+            .project-header {
+                flex-direction: column;
+            }
+
+            .edu-item,
+            .cert-item {
+                flex-direction: column;
+                gap: 4px;
+            }
+        }
+    </style>
 </head>
 
-<body class="d-flex flex-column h-100">
-    <main class="flex-shrink-0">
-        <!-- Navigation -->
-        <nav class="navbar navbar-expand-lg navbar-light bg-white pb-3">
-            <div class="container px-5">
-                <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary"><img
-                            src="assets/logo-bgwhite.png" alt="Logo" width="120px"></span></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation"><span
-                        class="navbar-toggler-icon"></span></button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
-                        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+<body>
 
-        <!-- Header -->
-        <header class="py-5">
-            <div class="container px-5 pb-5">
-                <div class="row gx-5 align-items-center">
-                    <div class="col-xxl-5">
-                        <div class="text-center text-xxl-start">
-                            <div class="badge bg-gradient-primary-to-secondary text-white mb-4">
-                                <div class="text-uppercase">Fullstack &middot; Web Developer &middot; Laravel &middot; Python
-                                </div>
-                            </div>
-                            <h1 class="display-3 fw-bolder mb-5"><span class="text-gradient d-inline">Hafidz Firman
-                                    Abdullah</span></h1>
-                            <p class="lead fw-light mb-4">Saya adalah mahasiswa S1 Informatika dengan keahlian di bidang
-                                pengembangan perangkat lunak, khususnya aplikasi berbasis web.</p>
-                            <div
-                                class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-xxl-start mb-3">
-                                <a class="btn btn-primary btn-lg px-5 py-3 me-sm-3 fs-6 fw-bolder"
-                                    href="resume.html">Resume</a>
-                                <a class="btn btn-outline-dark btn-lg px-5 py-3 fs-6 fw-bolder"
-                                    href="projects.html">Projects</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xxl-7">
-                        <div class="d-flex justify-content-center mt-5 mt-xxl-0">
-                            <div class="profile bg-gradient-primary-to-secondary">
-                                <img class="profile-img" src="assets/profile.png" alt="Hafidz Firman Abdullah" />
-                                <div class="dots-1">
-                                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
-                                        xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-                                        viewBox="0 0 191.6 1215.4" style="enable-background: new 0 0 191.6 1215.4"
-                                        xml:space="preserve">
-                                        <g transform="translate(0.000000,1280.000000) scale(0.100000,-0.100000)">
-                                            <path
-                                                d="M227.7,12788.6c-105-35-200-141-222-248c-43-206,163-412,369-369c155,32,275,190,260,339c-11,105-90,213-190,262        C383.7,12801.6,289.7,12808.6,227.7,12788.6z">
-                                            </path>
-                                            <path
-                                                d="M1507.7,12788.6c-151-50-253-216-222-362c25-119,136-230,254-255c194-41,395,142,375,339c-11,105-90,213-190,262        C1663.7,12801.6,1569.7,12808.6,1507.7,12788.6z">
-                                            </path>
-                                            <!-- ... (dots pattern) ... -->
-                                            <path
-                                                d="M227.7,1268.6c-105-35-200-141-222-248c-43-206,163-412,369-369c155,32,275,190,260,339c-11,105-90,213-190,262        C383.7,1281.6,289.7,1288.6,227.7,1268.6z">
-                                            </path>
-                                            <path
-                                                d="M1507.7,1268.6c-105-35-200-141-222-248c-43-206,163-412,369-369c155,32,275,190,260,339c-11,105-90,213-190,262        C1663.7,1281.6,1569.7,1288.6,1507.7,1268.6z">
-                                            </path>
-                                        </g>
-                                    </svg>
-                                </div>
-                                <div class="dots-2"><!-- SVG dots --></div>
-                                <div class="dots-3"><!-- SVG dots --></div>
-                                <div class="dots-4"><!-- SVG dots --></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
+    <div class="container">
 
-        <!-- About Section -->
-        <section class="bg-light py-5">
-            <div class="container px-5">
-                <div class="row gx-5 justify-content-center">
-                    <div class="col-xxl-8">
-                        <div class="text-center my-5">
-                            <h2 class="display-5 fw-bolder"><span class="text-gradient d-inline">About Me</span></h2>
-                            <p class="lead fw-light mb-4">Mahasiswa Informatika | Web Developer | Tentor</p>
-                            <p class="text-muted text-start">
-                                Saya adalah mahasiswa S1 Informatika di Universitas Muhammadiyah Surabaya yang memiliki
-                                ketertarikan dan keahlian di bidang pengembangan perangkat lunak, khususnya aplikasi
-                                berbasis web.
-                                Berpengalaman sebagai Web Developer dalam merancang, mengembangkan, menguji, dan
-                                memelihara aplikasi menggunakan <strong>Laravel, AngularJS, JavaScript, Bootstrap, dan
-                                    Tailwind CSS</strong>.
-                                Saya juga menguasai <strong>Python</strong> untuk otomasi, pengolahan data, dan
-                                implementasi dasar machine learning serta artificial intelligence.
-                                Terbiasa menggunakan <strong>Git, ClickUp, dan Trello</strong> dalam kolaborasi tim dan
-                                manajemen proyek.
-                            </p>
-                            <p class="text-muted text-start">
-                                Menguasai PHP, Python, HTML, CSS, JavaScript, MySQL, serta memahami MVC, OOP, RESTful
-                                API, dan SDLC.
-                                Memiliki kemampuan analitis, cepat beradaptasi dengan teknologi baru, serta mampu
-                                bekerja secara mandiri maupun dalam tim.
-                            </p>
-                            <div class="d-flex justify-content-center fs-2 gap-4 mt-4">
-                                <a class="text-gradient" href="https://instagram.com/adnan_attaruk" target="_blank"><i
-                                        class="bi bi-instagram"></i></a>
-                                <a class="text-gradient" href="https://www.linkedin.com/in/hafidz-firman-a23b0721a/"
-                                    target="_blank"><i class="bi bi-linkedin"></i></a>
-                                <a class="text-gradient" href="https://github.com/firman742" target="_blank"><i
-                                        class="bi bi-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- ============================================================ -->
+        <!-- COVER -->
+        <!-- ============================================================ -->
+        <div class="cover">
+            <div class="name">Hafidz Firman Abdullah</div>
+            <div class="title">Fullstack Web Developer &bull; Laravel &bull; Python</div>
+            <div class="tagline">"Building innovative web solutions"</div>
+            <div class="divider"></div>
+            <div class="contact-row">
+                <span>📧 hafidzfirman742@gmail.com</span>
+                <span>📱 +62 821-2723-6220</span>
+                <span>📍 Pasuruan, East Java</span>
             </div>
-        </section>
-    </main>
+        </div>
 
-    <!-- Footer -->
-    <footer class="bg-white py-4 mt-auto">
-        <div class="container px-5">
-            <div class="row align-items-center justify-content-between flex-column flex-sm-row">
-                <div class="col-auto">
-                    <div class="small m-0">Copyright &copy; Hafidz Firman Portfolio 2026</div>
-                </div>
-                <div class="col-auto">
-                    <a class="small" href="#!">Privacy</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="#!">Terms</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="contact.html">Contact</a>
+        <!-- ============================================================ -->
+        <!-- ABOUT ME -->
+        <!-- ============================================================ -->
+        <h2>Tentang Saya</h2>
+        <div class="row">
+            <div class="col-4">
+                <p style="margin-bottom: 10px;">
+                    Saya adalah mahasiswa S1 Informatika di <strong>Universitas Muhammadiyah Surabaya</strong>
+                    dengan keahlian di bidang pengembangan perangkat lunak, khususnya aplikasi berbasis web.
+                </p>
+                <p style="margin-bottom: 10px;">
+                    Berpengalaman sebagai Web Developer dalam merancang, mengembangkan, menguji, dan memelihara
+                    aplikasi menggunakan <strong>Laravel, AngularJS, JavaScript, Bootstrap, dan Tailwind CSS</strong>.
+                </p>
+                <p>
+                    Saya juga menguasai <strong>Python</strong> untuk otomasi, pengolahan data, dan implementasi
+                    dasar machine learning serta artificial intelligence. Terbiasa menggunakan <strong>Git, ClickUp,
+                        dan Trello</strong> dalam kolaborasi tim dan manajemen proyek.
+                </p>
+            </div>
+            <div class="col-2">
+                <div class="card" style="border-left-color: #0a2540;">
+                    <h4 style="margin-top: 0;">Status</h4>
+                    <p style="font-size: 14px; margin-bottom: 4px;">Mahasiswa Informatika</p>
+                    <p style="font-size: 14px; margin-bottom: 4px;">Web Developer</p>
+                    <p style="font-size: 14px;">Tentor</p>
+                    <hr style="margin: 12px 0; border: none; border-top: 1px solid #e2e8f0;" />
+                    <p style="font-size: 13px; color: #475569; margin-bottom: 0;">
+                        <strong>Menguasai:</strong> PHP, Python, HTML, CSS, JavaScript, MySQL, MVC, OOP, RESTful API,
+                        SDLC
+                    </p>
                 </div>
             </div>
         </div>
-    </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/scripts.js"></script>
+        <!-- ============================================================ -->
+        <!-- SKILLS -->
+        <!-- ============================================================ -->
+        <h2>Keahlian Teknis</h2>
+        <div class="row">
+            <div class="col-3">
+                <h4>Backend</h4>
+                <div class="skill-grid">
+                    <span class="skill-tag primary">PHP</span>
+                    <span class="skill-tag primary">Laravel</span>
+                    <span class="skill-tag primary">Python</span>
+                    <span class="skill-tag primary">Django</span>
+                </div>
+            </div>
+            <div class="col-3">
+                <h4>Frontend</h4>
+                <div class="skill-grid">
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">AngularJS</span>
+                    <span class="skill-tag">React JS</span>
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">Bootstrap</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                </div>
+            </div>
+            <div class="col-3">
+                <h4>Database &amp; Tools</h4>
+                <div class="skill-grid">
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">REST API</span>
+                    <span class="skill-tag">ClickUp</span>
+                    <span class="skill-tag">Trello</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- EXPERIENCE -->
+        <!-- ============================================================ -->
+        <h2>Pengalaman Kerja</h2>
+
+        <div class="card">
+            <div
+                style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 6px;">
+                <h3 style="margin-bottom: 0;">Web Developer</h3>
+                <span class="text-muted" style="font-weight: 600;">2022 &ndash; 2026</span>
+            </div>
+            <div class="text-muted" style="margin-bottom: 8px;">PT. Mumtaz Teknologi Indonesia &bull; Surabaya</div>
+            <ul style="list-style: none; padding-left: 0; margin: 0; font-size: 14px;">
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Mengembangkan dan memelihara aplikasi web menggunakan Laravel
+                </li>
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Terlibat dalam pengembangan <strong>LMS</strong> dan <strong>Sistem PPDB</strong>
+                </li>
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Analisis kebutuhan, perancangan fitur, implementasi backend &amp; frontend
+                </li>
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Integrasi database dan RESTful API
+                </li>
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Kolaborasi tim dengan Git, ClickUp, dan Trello
+                </li>
+            </ul>
+        </div>
+
+        <div class="card card-gray">
+            <div
+                style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 6px;">
+                <h3 style="margin-bottom: 0;">Magang Web Developer</h3>
+                <span class="text-muted" style="font-weight: 600;">Feb &ndash; Mar 2022</span>
+            </div>
+            <div class="text-muted" style="margin-bottom: 8px;">PT. Mumtaz Teknologi Indonesia &bull; Surabaya</div>
+            <ul style="list-style: none; padding-left: 0; margin: 0; font-size: 14px;">
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Meningkatkan tampilan website dengan template <strong>Metronic</strong> modern
+                </li>
+                <li style="padding: 2px 0 2px 20px; position: relative;">
+                    <span style="position: absolute; left: 0; color: #2563eb;">▸</span>
+                    Menghasilkan antarmuka yang responsif dan menarik bagi pengguna
+                </li>
+            </ul>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- PROJECTS -->
+        <!-- ============================================================ -->
+        <h2>Proyek Unggulan</h2>
+
+        <!-- Project 1 -->
+        <div class="project">
+            <div class="project-header">
+                <h3 style="margin-bottom: 0;">SIBI &ndash; Sistem Indikator Belajar Inklusif</h3>
+                <span class="text-muted text-sm">Fullstack Developer</span>
+            </div>
+            <div class="project-tech">
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Bootstrap</span>
+            </div>
+            <p style="font-size: 14px; color: #475569; margin: 4px 0 0 0;">
+                Memetakan kecerdasan emosional siswa difabel untuk analisis perkembangan dan penyesuaian program
+                pembelajaran.
+            </p>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project">
+            <div class="project-header">
+                <h3 style="margin-bottom: 0;">Website Management Bimbel Zidnan Course</h3>
+                <span class="text-muted text-sm">Fullstack Developer</span>
+            </div>
+            <div class="project-tech">
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Bootstrap</span>
+                <span>Midtrans</span>
+            </div>
+            <ul>
+                <li>Manajemen data siswa, tutor, jadwal, kelas, dan pembayaran</li>
+                <li>Komunikasi real-time antara admin, tutor, siswa, dan wali murid</li>
+                <li><strong>Job portal / lowongan kerja</strong> untuk rekrutmen tutor dan staf</li>
+                <li>Laporan keuangan dan dashboard monitoring</li>
+            </ul>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project">
+            <div class="project-header">
+                <h3 style="margin-bottom: 0;">Sistem Informasi Akuntansi PW Aisyiyah Jatim</h3>
+                <span class="text-muted text-sm">Fullstack Developer</span>
+            </div>
+            <div class="project-tech">
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Chart.js</span>
+            </div>
+            <ul>
+                <li>Pengelolaan transaksi keuangan, jurnal umum, dan buku besar</li>
+                <li>Neraca saldo, laporan laba rugi, dan laporan posisi keuangan</li>
+                <li>Export laporan ke PDF/Excel</li>
+            </ul>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
+            <div class="project-header">
+                <h3 style="margin-bottom: 0;">Sistem Kendali Disposisi Surat Berbasis AI</h3>
+                <span class="text-muted text-sm">Fullstack + AI Integration</span>
+            </div>
+            <div class="project-tech">
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Python</span>
+                <span>NLP</span>
+            </div>
+            <ul>
+                <li>Klasifikasi surat otomatis dengan <strong>Natural Language Processing (NLP)</strong></li>
+                <li>Rekomendasi disposisi berdasarkan isi surat</li>
+                <li>Alur disposisi bertingkat sesuai struktur organisasi</li>
+                <li>Monitoring status disposisi real-time &amp; pengarsipan dokumen</li>
+            </ul>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- EDUCATION -->
+        <!-- ============================================================ -->
+        <h2 style="margin-top: 36px;">Pendidikan</h2>
+
+        <div class="edu-item">
+            <div>
+                <strong>Universitas Muhammadiyah Surabaya</strong>
+                <div class="text-muted">S1 Informatika</div>
+            </div>
+            <span class="year">2022 &ndash; Now</span>
+        </div>
+
+        <div class="edu-item">
+            <div>
+                <strong>MA Darussalam Gempol</strong>
+                <div class="text-muted">Jurusan IPA</div>
+            </div>
+            <span class="year">2018 &ndash; 2022</span>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- CERTIFICATIONS -->
+        <!-- ============================================================ -->
+        <h2>Sertifikasi &amp; Pelatihan</h2>
+
+        <div class="cert-item">
+            <div>
+                <strong>Belajar Dasar Visualisasi Data</strong>
+                <span class="text-muted">— Dicoding</span>
+            </div>
+            <span class="year">2024</span>
+        </div>
+
+        <div class="cert-item">
+            <div>
+                <strong>Pemateri Workshop "Python"</strong>
+                <span class="text-muted">— UMSurabaya</span>
+                <div class="text-muted text-sm">Dasar Python, OOP, Virtual Environment, Django</div>
+            </div>
+            <span class="year">2024</span>
+        </div>
+
+        <div class="cert-item">
+            <div>
+                <strong>Belajar Dasar Pemrograman Web</strong>
+                <span class="text-muted">— Dicoding</span>
+                <div class="text-muted text-sm">HTML, CSS, JavaScript, Flexbox, DOM Manipulation</div>
+            </div>
+            <span class="year">2022</span>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- CONTACT -->
+        <!-- ============================================================ -->
+        <h2>Kontak</h2>
+
+        <div class="contact-grid">
+            <span>📧 <a href="mailto:hafidzfirman742@gmail.com">hafidzfirman742@gmail.com</a></span>
+            <span>📱 +62 821-2723-6220</span>
+            <span>📍 Balun, Kejapanan, Gempol, Pasuruan</span>
+            <span>🔗 <a href="https://linkedin.com/in/hafidz-firman-a23b0721a"
+                    target="_blank">linkedin.com/in/hafidz-firman-a23b0721a</a></span>
+            <span>🐙 <a href="https://github.com/firman742" target="_blank">github.com/firman742</a></span>
+            <span>📷 <a href="https://instagram.com/adnan_attaruk" target="_blank">@adnan_attaruk</a></span>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- FOOTER -->
+        <!-- ============================================================ -->
+        <div
+            style="margin-top: 40px; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 20px; font-size: 13px; color: #94a3b8;">
+            &copy; 2026 Hafidz Firman Abdullah &bull; Portfolio ini juga tersedia di
+            <a href="https://firman742.github.io" style="color: #2563eb; text-decoration: none;">firman742.github.io</a>
+        </div>
+
+    </div>
+
 </body>
 
 </html>
