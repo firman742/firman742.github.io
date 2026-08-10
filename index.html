@@ -80,6 +80,55 @@
             font-weight: 700;
         }
 
+        /* ========== SVG ICON STYLES ========== */
+        .icon-svg {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            min-width: 32px;
+            min-height: 32px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            border: 2px solid #e2e8f0;
+            padding: 6px;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+            vertical-align: middle;
+        }
+
+        .icon-svg img,
+        .icon-svg svg {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .icon-svg-sm {
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            min-height: 24px;
+            padding: 4px;
+            border-width: 1.5px;
+        }
+
+        .icon-svg-lg {
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            min-height: 40px;
+            padding: 8px;
+            border-width: 2px;
+        }
+
+        .icon-svg:hover {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
         /* ========== LAYOUT ========== */
         .row {
             display: flex;
@@ -155,10 +204,24 @@
             margin-top: 8px;
         }
 
-        .cover .contact-row span {
+        .cover .contact-row .contact-item {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 6px 14px 6px 8px;
+            border-radius: 30px;
+            backdrop-filter: blur(4px);
+        }
+
+        .cover .contact-row .contact-item .icon-svg {
+            background-color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.3);
+            width: 28px;
+            height: 28px;
+            min-width: 28px;
+            min-height: 28px;
+            padding: 5px;
         }
 
         /* ========== CARD ========== */
@@ -210,8 +273,8 @@
 
         /* ========== PROJECT ========== */
         .project {
-            margin-bottom: 20px;
-            padding-bottom: 20px;
+            margin-bottom: 28px;
+            padding-bottom: 24px;
             border-bottom: 1px solid #e2e8f0;
         }
 
@@ -265,6 +328,153 @@
             font-weight: 700;
         }
 
+        /* ========== PROJECT SCREENSHOT ========== */
+        .project-screenshot {
+            margin-top: 12px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background: #f8fafc;
+            text-align: center;
+            cursor: pointer;
+            position: relative;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-screenshot:hover {
+            transform: scale(1.005);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-screenshot img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-screenshot .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            border-radius: 10px;
+        }
+
+        .project-screenshot:hover .overlay {
+            opacity: 1;
+        }
+
+        .project-screenshot .overlay span {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #0a2540;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .project-screenshot .caption {
+            padding: 8px 12px;
+            font-size: 12px;
+            color: #64748b;
+            background: #f1f5f9;
+            font-style: italic;
+        }
+
+        .project-screenshot-placeholder {
+            padding: 40px 20px;
+            background: #e2e8f0;
+            color: #64748b;
+            font-size: 14px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .project-screenshot-placeholder .icon {
+            font-size: 32px;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        /* ========== LIGHTBOX / POPUP ========== */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox .lightbox-content {
+            max-width: 90%;
+            max-height: 85vh;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            object-fit: contain;
+            background: #ffffff;
+            padding: 4px;
+        }
+
+        .lightbox .lightbox-caption {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.7);
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 500;
+            pointer-events: none;
+            white-space: nowrap;
+            max-width: 80%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .lightbox .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #ffffff;
+            font-size: 40px;
+            font-weight: 300;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            line-height: 1;
+        }
+
+        .lightbox .lightbox-close:hover {
+            transform: rotate(90deg);
+        }
+
         /* ========== EDUCATION ========== */
         .edu-item {
             display: flex;
@@ -310,20 +520,36 @@
         .contact-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 16px 32px;
+            gap: 16px 24px;
             background: #f8fafc;
-            padding: 16px 20px;
+            padding: 16px 24px;
             border-radius: 10px;
             margin-top: 6px;
         }
 
-        .contact-grid a {
+        .contact-grid .contact-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .contact-grid .contact-item a {
             color: #2563eb;
             text-decoration: none;
         }
 
-        .contact-grid a:hover {
+        .contact-grid .contact-item a:hover {
             text-decoration: underline;
+        }
+
+        .contact-grid .contact-item .icon-svg {
+            width: 28px;
+            height: 28px;
+            min-width: 28px;
+            min-height: 28px;
+            padding: 5px;
+            border-color: #cbd5e1;
         }
 
         /* ========== PRINT STYLES ========== */
@@ -345,6 +571,19 @@
                 color-adjust: exact !important;
             }
 
+            .cover .contact-row .contact-item {
+                background: rgba(255, 255, 255, 0.1);
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            .icon-svg {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
             .skill-tag,
             .project-tech span {
                 -webkit-print-color-adjust: exact !important;
@@ -361,6 +600,21 @@
 
             .project {
                 break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            .project-screenshot {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                cursor: default;
+            }
+
+            .project-screenshot .overlay {
+                display: none !important;
+            }
+
+            .project-screenshot img {
+                max-height: 220px;
             }
 
             h2 {
@@ -368,6 +622,16 @@
                 -webkit-print-color-adjust: exact !important;
                 print-color-adjust: exact !important;
                 color-adjust: exact !important;
+            }
+
+            .contact-grid {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            .lightbox {
+                display: none !important;
             }
         }
 
@@ -408,6 +672,37 @@
                 flex-direction: column;
                 gap: 4px;
             }
+
+            .project-screenshot img {
+                max-height: 180px;
+            }
+
+            .contact-grid {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .cover .contact-row .contact-item {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .lightbox {
+                padding: 16px;
+            }
+
+            .lightbox .lightbox-caption {
+                bottom: 16px;
+                font-size: 12px;
+                padding: 6px 16px;
+                white-space: normal;
+            }
+
+            .lightbox .lightbox-close {
+                top: 12px;
+                right: 16px;
+                font-size: 30px;
+            }
         }
     </style>
 </head>
@@ -425,9 +720,24 @@
             <div class="tagline">"Building innovative web solutions"</div>
             <div class="divider"></div>
             <div class="contact-row">
-                <span>📧 hafidzfirman742@gmail.com</span>
-                <span>📱 +62 821-2723-6220</span>
-                <span>📍 Pasuruan, East Java</span>
+                <span class="contact-item">
+                    <span class="icon-svg icon-svg-sm">
+                        <img src="assets/svg/email.svg" alt="Email Icon" />
+                    </span>
+                    hafidzfirman742@gmail.com
+                </span>
+                <span class="contact-item">
+                    <span class="icon-svg icon-svg-sm">
+                        <img src="assets/svg/whatsapp.svg" alt="Phone Icon" />
+                    </span>
+                    +62 821-2723-6220
+                </span>
+                <span class="contact-item">
+                    <span class="icon-svg icon-svg-sm">
+                        <img src="assets/svg/location.svg" alt="Location Icon" />
+                    </span>
+                    Pasuruan, East Java
+                </span>
             </div>
         </div>
 
@@ -565,25 +875,41 @@
         <!-- ============================================================ -->
         <h2>Proyek Unggulan</h2>
 
-        <!-- Project 1 -->
+        <!-- ===== PROJECT 1 ===== -->
         <div class="project">
             <div class="project-header">
                 <h3 style="margin-bottom: 0;">SIBI &ndash; Sistem Indikator Belajar Inklusif</h3>
                 <span class="text-muted text-sm">Fullstack Developer</span>
             </div>
             <div class="project-tech">
-                <span>PHP</span>
-                <span>Laravel</span>
+                <span>Python</span>
+                <span>Streamlit</span>
                 <span>MySQL</span>
-                <span>Bootstrap</span>
+                <span>MNE-Python</span>
+                <span>NumPy</span>
+                <span>Pandas</span>
             </div>
-            <p style="font-size: 14px; color: #475569; margin: 4px 0 0 0;">
+            <p style="font-size: 14px; color: #475569; margin: 4px 0 8px 0;">
                 Memetakan kecerdasan emosional siswa difabel untuk analisis perkembangan dan penyesuaian program
                 pembelajaran.
             </p>
+
+            <div class="project-screenshot" onclick="openLightbox(this)">
+                <img src="assets/screenshots/sibi.png" alt="Screenshot SIBI - Sistem Indikator Belajar Inklusif"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <div class="project-screenshot-placeholder" style="display: none;">
+                    <span class="icon">🖼️</span>
+                    Screenshot SIBI<br />
+                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/sibi.png)</span>
+                </div>
+                <div class="overlay">
+                    <span>🔍 Klik untuk perbesar</span>
+                </div>
+                <div class="caption">📸 Dashboard pemetaan kecerdasan emosional siswa difabel</div>
+            </div>
         </div>
 
-        <!-- Project 2 -->
+        <!-- ===== PROJECT 2 ===== -->
         <div class="project">
             <div class="project-header">
                 <h3 style="margin-bottom: 0;">Website Management Bimbel Zidnan Course</h3>
@@ -602,9 +928,23 @@
                 <li><strong>Job portal / lowongan kerja</strong> untuk rekrutmen tutor dan staf</li>
                 <li>Laporan keuangan dan dashboard monitoring</li>
             </ul>
+
+            <div class="project-screenshot" onclick="openLightbox(this)">
+                <img src="assets/screenshots/zidnan.png" alt="Screenshot Zidnan Course - Management Bimbel"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <div class="project-screenshot-placeholder" style="display: none;">
+                    <span class="icon">🖼️</span>
+                    Screenshot Zidnan Course<br />
+                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/zidnan.png)</span>
+                </div>
+                <div class="overlay">
+                    <span>🔍 Klik untuk perbesar</span>
+                </div>
+                <div class="caption">📸 Dashboard manajemen bimbingan belajar &amp; job portal</div>
+            </div>
         </div>
 
-        <!-- Project 3 -->
+        <!-- ===== PROJECT 3 ===== -->
         <div class="project">
             <div class="project-header">
                 <h3 style="margin-bottom: 0;">Sistem Informasi Akuntansi PW Aisyiyah Jatim</h3>
@@ -615,15 +955,31 @@
                 <span>Laravel</span>
                 <span>MySQL</span>
                 <span>Chart.js</span>
+                <span>Alphine.js</span>
+                <span>Tailwind</span>
             </div>
             <ul>
                 <li>Pengelolaan transaksi keuangan, jurnal umum, dan buku besar</li>
                 <li>Neraca saldo, laporan laba rugi, dan laporan posisi keuangan</li>
                 <li>Export laporan ke PDF/Excel</li>
             </ul>
+
+            <div class="project-screenshot" onclick="openLightbox(this)">
+                <img src="assets/screenshots/aisyah.png" alt="Screenshot SIA PW Aisyiyah Jatim"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <div class="project-screenshot-placeholder" style="display: none;">
+                    <span class="icon">🖼️</span>
+                    Screenshot Aisyiyah Accounting<br />
+                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/aisyah.png)</span>
+                </div>
+                <div class="overlay">
+                    <span>🔍 Klik untuk perbesar</span>
+                </div>
+                <div class="caption">📸 Laporan keuangan &amp; dashboard akuntansi</div>
+            </div>
         </div>
 
-        <!-- Project 4 -->
+        <!-- ===== PROJECT 4 ===== -->
         <div class="project" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
             <div class="project-header">
                 <h3 style="margin-bottom: 0;">Sistem Kendali Disposisi Surat Berbasis AI</h3>
@@ -635,6 +991,8 @@
                 <span>MySQL</span>
                 <span>Python</span>
                 <span>NLP</span>
+                <span>Alphine.js</span>
+                <span>Tailwind</span>
             </div>
             <ul>
                 <li>Klasifikasi surat otomatis dengan <strong>Natural Language Processing (NLP)</strong></li>
@@ -642,6 +1000,20 @@
                 <li>Alur disposisi bertingkat sesuai struktur organisasi</li>
                 <li>Monitoring status disposisi real-time &amp; pengarsipan dokumen</li>
             </ul>
+
+            <div class="project-screenshot" onclick="openLightbox(this)">
+                <img src="assets/screenshots/disposisi.png" alt="Screenshot Sistem Disposisi Surat AI"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <div class="project-screenshot-placeholder" style="display: none;">
+                    <span class="icon">🖼️</span>
+                    Screenshot Disposisi AI<br />
+                    <span style="font-size: 12px;">(Tambahkan gambar di: assets/screenshots/disposisi.png)</span>
+                </div>
+                <div class="overlay">
+                    <span>🔍 Klik untuk perbesar</span>
+                </div>
+                <div class="caption">📸 Dashboard disposisi surat berbasis NLP</div>
+            </div>
         </div>
 
         <!-- ============================================================ -->
@@ -702,13 +1074,43 @@
         <h2>Kontak</h2>
 
         <div class="contact-grid">
-            <span>📧 <a href="mailto:hafidzfirman742@gmail.com">hafidzfirman742@gmail.com</a></span>
-            <span>📱 +62 821-2723-6220</span>
-            <span>📍 Balun, Kejapanan, Gempol, Pasuruan</span>
-            <span>🔗 <a href="https://linkedin.com/in/hafidz-firman-a23b0721a"
-                    target="_blank">linkedin.com/in/hafidz-firman-a23b0721a</a></span>
-            <span>🐙 <a href="https://github.com/firman742" target="_blank">github.com/firman742</a></span>
-            <span>📷 <a href="https://instagram.com/adnan_attaruk" target="_blank">@adnan_attaruk</a></span>
+            <span class="contact-item">
+                <span class="icon-svg icon-svg-sm">
+                    <img src="assets/svg/email.svg" alt="Email Icon" />
+                </span>
+                <a href="mailto:hafidzfirman742@gmail.com">hafidzfirman742@gmail.com</a>
+            </span>
+            <span class="contact-item">
+                <span class="icon-svg icon-svg-sm">
+                    <img src="assets/svg/whatsapp.svg" alt="Phone Icon" />
+                </span>
+                +62 821-2723-6220
+            </span>
+            <span class="contact-item">
+                <span class="icon-svg icon-svg-sm">
+                    <img src="assets/svg/location.svg" alt="Location Icon" />
+                </span>
+                Balun, Kejapanan, Gempol, Pasuruan
+            </span>
+            <span class="contact-item">
+                <span class="icon-svg icon-svg-sm">
+                    <img src="assets/svg/linkedin.svg" alt="LinkedIn Icon" />
+                </span>
+                <a href="https://linkedin.com/in/hafidz-firman-a23b0721a"
+                    target="_blank">linkedin.com/in/hafidz-firman-a23b0721a</a>
+            </span>
+            <span class="contact-item">
+                <span class="icon-svg icon-svg-sm">
+                    <img src="assets/svg/github.svg" alt="GitHub Icon" />
+                </span>
+                <a href="https://github.com/firman742" target="_blank">github.com/firman742</a>
+            </span>
+            <span class="contact-item">
+                <span class="icon-svg icon-svg-sm">
+                    <img src="assets/svg/instagram.svg" alt="Instagram Icon" />
+                </span>
+                <a href="https://instagram.com/adnan_attaruk" target="_blank">@adnan_attaruk</a>
+            </span>
         </div>
 
         <!-- ============================================================ -->
@@ -721,6 +1123,89 @@
         </div>
 
     </div>
+
+    <!-- ============================================================ -->
+    <!-- LIGHTBOX / POPUP -->
+    <!-- ============================================================ -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+        <img class="lightbox-content" id="lightboxImage" src="" alt="Preview" />
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT -->
+    <!-- ============================================================ -->
+    <script>
+        /**
+         * Buka lightbox dengan gambar dari elemen yang diklik
+         * @param {HTMLElement} element - Elemen .project-screenshot yang diklik
+         */
+        function openLightbox(element) {
+            // Cari gambar di dalam elemen
+            const img = element.querySelector('img');
+            if (!img) return;
+
+            // Cari caption
+            const caption = element.querySelector('.caption');
+            const captionText = caption ? caption.textContent.trim() : '';
+
+            // Set gambar ke lightbox
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt || 'Screenshot proyek';
+            lightboxCaption.textContent = captionText;
+
+            // Tampilkan lightbox
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent scroll
+
+            // Tambahkan event keyboard untuk ESC
+            document.addEventListener('keydown', handleEscKey);
+        }
+
+        /**
+         * Tutup lightbox
+         */
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = ''; // Restore scroll
+            document.removeEventListener('keydown', handleEscKey);
+        }
+
+        /**
+         * Handle tombol ESC untuk menutup lightbox
+         */
+        function handleEscKey(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        }
+
+        /**
+         * Mencegah klik pada gambar menutup lightbox (agar user bisa melihat detail)
+         * Tapi klik di luar gambar akan menutup
+         */
+        document.addEventListener('DOMContentLoaded', function () {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImage');
+
+            // Klik pada gambar tidak menutup lightbox
+            lightboxImg.addEventListener('click', function (e) {
+                e.stopPropagation();
+            });
+
+            // Klik pada caption juga tidak menutup
+            const caption = document.getElementById('lightboxCaption');
+            caption.addEventListener('click', function (e) {
+                e.stopPropagation();
+            });
+        });
+    </script>
 
 </body>
 
